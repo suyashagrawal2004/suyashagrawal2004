@@ -34,7 +34,7 @@ At **Appiness Interactive** I work on **Vola**, an AI voice campaign platform th
 
 <img align="right" width="250" src="./assets/eduhire.svg" alt="EduHire radius search: a ping ring expands from a school and lights up teachers within 5 km, top match 1.8 km away" />
 
-### EduHire &nbsp;·&nbsp; [edujobs.in](https://edujobs.in)
+### EduJobs &nbsp;·&nbsp; [edujobs.in](https://edujobs.in)
 
 A hyperlocal recruitment marketplace that matches preschool teachers to schools within 5 km. Built solo.
 
